@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — SMS Inboxly</title>
+  <style>
+    :root {
+      --bg: #F3F5F9;
+      --card: #FFFFFF;
+      --border: #E6EAF2;
+      --ink: #0F172A;
+      --sub: #475569;
+      --accent: #1D4ED8;
+      --soft: #EFF6FF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      margin: 0 0 24px;
+      font-size: 13px;
+      color: #64748B;
+    }
+    .highlight {
+      background: var(--soft);
+      border: 1px solid #BFDBFE;
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 14.5px;
+      color: #1E3A8A;
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      color: var(--sub);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      background: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 13px;
+      color: #64748B;
+    }
+    @media (max-width: 520px) {
+      .card { padding: 24px 18px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <span class="badge">100% Offline App</span>
+      <h1>Privacy Policy for SMS Inboxly</h1>
+      <p class="updated">Last updated: December 29, 2026 · Package: <code>com.spartan24v.inboxly</code></p>
+
+      <div class="highlight">
+        <strong>Short version:</strong> SMS Inboxly works 100% offline on your device. It does not request the <code>INTERNET</code> permission, has no servers, contains no ads or analytics, and never collects, transmits, or sells any personal data.
+      </div>
+
+      <h2>1. Data Collection &amp; Sharing</h2>
+      <p>SMS Inboxly does <strong>not</strong> collect, transmit, store remotely, or share any personal information, SMS messages, contacts, OTPs, financial transactions, or device identifiers with the developer or any third party.</p>
+      <p>The app manifest intentionally excludes the Android <code>INTERNET</code> permission, so it is technically impossible for SMS Inboxly to send your data over the network.</p>
+
+      <h2>2. Permissions Used (and Why)</h2>
+      <p>All permissions are used strictly on your device to provide core SMS organizer functionality:</p>
+      <ul>
+        <li><strong>SMS permissions</strong> (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, <code>SEND_SMS</code>): Required to act as a default SMS handler — to read, send, receive, delete, search, and locally categorize your text messages (Personal, Finance, OTP, Offers, Spam), detect credit card due dates, and extract upcoming dated reminders.</li>
+        <li><strong>Contacts</strong> (<code>READ_CONTACTS</code>): Used locally to display contact names for saved phone numbers and let you search contacts when starting a new SMS. Contact data never leaves your phone.</li>
+        <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Used to show local incoming SMS alerts (with one-tap OTP copy) and local credit card bill due-date reminders.</li>
+      </ul>
+
+      <h2>3. Local Storage &amp; Backups</h2>
+      <p>Message classifications, card nicknames, saved message snapshots, drafts, spam sender rules, and theme/font preferences are stored exclusively in the app's private on-device SQLite (Room) database and DataStore. Android cloud backup is disabled (<code>android:allowBackup="false"</code>).</p>
+
+      <h2>4. Third-Party Services, Ads &amp; Analytics</h2>
+      <p>SMS Inboxly contains <strong>no</strong> third-party SDKs, <strong>no</strong> advertising networks, <strong>no</strong> crash-reporting tools, and <strong>no</strong> analytics trackers.</p>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>You control all local data at any time. You can delete individual messages or conversations inside the app, remove saved snapshots from the Saved tab, or erase all app-stored data immediately by clearing app storage or uninstalling SMS Inboxly.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Because SMS Inboxly does not collect any personal information from anyone, it does not knowingly collect data from children under 13.</p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>If a future version changes how data or permissions are handled, this Privacy Policy will be updated on this page before the update is published.</p>
+
+      <h2>8. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, you can contact the developer at: <strong>spartan24v@gmail.com</strong></p>
+    </main>
+
+    <footer>SMS Inboxly · Strictly Offline SMS Organizer</footer>
+  </div>
+</body>
+</html>
